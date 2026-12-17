@@ -23,8 +23,6 @@ Python app cataloguing ~3,000 vinyl records (techno, drum & bass, breaks) via th
 - **Positions:** editing one copy's position changes only that copy; a separate "insert" action shifts later copies.
 - **Planned layout:** src layout, `src/record_catalogue/` (`discogs.py` is the only module that calls the Discogs API; `models.py`, `storage.py` with SQLite, `cli.py`; later `ocr.py`, `capture.py`, `review.py`, `shelving.py`), pytest in `tests/`, secrets (Discogs token, Azure keys) in a git-ignored `.env`.
 
-I want to build a Python app that catalogues my vinyl collection (about 3,000 records) using the Discogs API. Later it will recognise records from webcam photos and run in Azure as containers. I'm learning, so explain your reasoning in plain words. Propose a project structure and the first three small steps. Do not write any code yet.
-
 ## How we work
 - I'm learning. Explain each change in plain words before making it.
 - Use plan mode first for anything bigger than a few lines.
